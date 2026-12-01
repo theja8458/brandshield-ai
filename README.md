@@ -194,7 +194,7 @@ BrandShield AI maintains explicit provenance tracking for every record in the sy
 ## Key Features & Platform Guarantees
 
 1. **Pre-Scoring Official-Asset Safety Guard**:
-   * Official brand assets (verified handles, DIDs, website domains, App Store bundle IDs, developer IDs) are evaluated *before* scoring.
+   * Official brand assets (verified handles, DIDs, website domains, App Store bundle IDs, developer IDs,) are evaluated *before* scoring.
    * Legitimate properties receive an `OFFICIAL_EXCLUDED` status and a score of 0, excluding them from active alert metrics.
 2. **Transparent Provenance & Evidence Cards**:
    * Every record maintains explicit origin attribution (`live_connector`, `demo`, or `manual`).
